@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>综合玄学空间 · Metaphysics Space</title>
+<style>
+*{box-sizing:border-box;margin:0}body{font-family:"Songti SC","STSong","SimSun",serif;background:#f6f1e7;color:#2b2620;padding:30px 18px 50px;background-image:radial-gradient(ellipse at 20% 0%,#fbf7ee,transparent 60%)}
+.wrap{max-width:1040px;margin:auto}header{text-align:center;margin-bottom:26px}
+.seal{display:inline-block;background:#b03a2e;color:#fff;border-radius:6px;padding:4px 10px;font-size:13px;letter-spacing:.3em;margin-bottom:12px}
+h1{font-size:34px;letter-spacing:.18em}.sub{color:#8a7d68;margin-top:8px;font-size:14px;letter-spacing:.1em}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin-bottom:16px}
+.card{background:#fffdf8;border:1px solid #e6dcc8;border-radius:16px;padding:22px;box-shadow:0 8px 22px rgba(120,95,50,.08)}
+.card h2{font-size:17px;letter-spacing:.14em;margin-bottom:16px;color:#5c4a2e}.wide{grid-column:span 2}@media(max-width:640px){.wide{grid-column:span 1}}
+.tarot{display:flex;gap:12px}.tcard{flex:1;text-align:center;border:1px solid #d9c9a3;border-radius:12px;padding:18px 8px;background:linear-gradient(170deg,#fffaf0,#f7ecd4)}
+.tcard .face{font-size:34px}.tcard b{display:block;margin:10px 0 4px;font-size:15px}.tcard span{color:#8a7d68;font-size:12px}
+.bar{display:flex;align-items:center;gap:10px;font-size:13px;margin:9px 0}.bar label{width:56px}.track{flex:1;height:7px;background:#eee3cd;border-radius:99px;overflow:hidden}.fill{height:100%;background:linear-gradient(90deg,#c9a45c,#b03a2e);border-radius:99px}
+.yiji{display:flex;gap:14px}.yiji div{flex:1;line-height:1.9;font-size:14px}.yi b{color:#1d7a43}.ji b{color:#b03a2e}
+.coins{font-size:30px;letter-spacing:.35em;text-align:center;margin:8px 0}.lines{text-align:center;font-size:22px;line-height:1.5;letter-spacing:.2em;min-height:132px}
+button{display:block;margin:14px auto 4px;background:#b03a2e;color:#fff;border:0;border-radius:999px;padding:11px 34px;font-size:15px;letter-spacing:.2em;cursor:pointer;font-family:inherit}
+button:hover{background:#962f25}.gua{text-align:center;color:#5c4a2e;font-size:14px;line-height:1.8}
+.zodiac{display:grid;grid-template-columns:repeat(auto-fill,minmax(86px,1fr));gap:10px;text-align:center;font-size:13px}
+.zodiac div{border:1px solid #e6dcc8;border-radius:12px;padding:12px 4px;background:#fffaf0}.zodiac b{display:block;font-size:20px;margin-bottom:5px}
+footer{text-align:center;color:#a3937a;font-size:12px;margin-top:26px;line-height:1.9}
+</style></head><body><div class="wrap">
+<header><div class="seal">玄 学</div><h1>综合玄学空间</h1><p class="sub">今日运势 · 塔罗 · 六爻 · 星座 · 姓名学（演示数据，仅供娱乐）</p></header>
+<div class="grid">
+<div class="card wide"><h2>☀ 今日运势 · 塔罗三牌</h2><div class="tarot">
+<div class="tcard"><div class="face">👑</div><b>星币国王 · 正位</b><span>今日主运 · 守成经营</span></div>
+<div class="tcard"><div class="face">⚔️</div><b>宝剑四 · 逆位</b><span>学业事业 · 休整后复起</span></div>
+<div class="tcard"><div class="face">🌙</div><b>女祭司 · 正位</b><span>感情人缘 · 静观直觉</span></div>
+</div></div>
+<div class="card"><h2>运势指数</h2>
+<div class="bar"><label>财运</label><div class="track"><div class="fill" style="width:80%"></div></div>80</div>
+<div class="bar"><label>学业</label><div class="track"><div class="fill" style="width:71%"></div></div>71</div>
+<div class="bar"><label>人缘</label><div class="track"><div class="fill" style="width:68%"></div></div>68</div>
+<div class="bar"><label>感情</label><div class="track"><div class="fill" style="width:63%"></div></div>63</div>
+<div class="bar"><label>健康</label><div class="track"><div class="fill" style="width:56%"></div></div>56</div>
+<p style="font-size:13px;color:#8a7d68;margin-top:12px">幸运色 墨绿 · 幸运数字 5 · 吉方位 东北 · 吉时 09:00–10:59</p></div>
+</div>
+<div class="grid">
+<div class="card"><h2>宜 / 忌</h2><div class="yiji">
+<div class="yi"><b>宜</b><br>整理账目<br>复习错题<br>静心复盘</div>
+<div class="ji"><b>忌</b><br>远行赶路<br>冲动消费<br>熬夜硬撑</div>
+</div></div>
+<div class="card wide"><h2>🪙 六爻起卦</h2>
+<div class="coins">◯ ◯ ◯</div><div class="lines" id="lines">点击下方摇卦<br>三枚铜钱 · 摇满六爻</div>
+<p class="gua" id="gua"></p><button onclick="cast()">摇 卦</button></div>
+</div>
+<div class="card"><h2>♈ 星座今日速览</h2><div class="zodiac">
+<div><b>♈</b>白羊 · 76</div><div><b>♉</b>金牛 · 82</div><div><b>♊</b>双子 · 69</div><div><b>♋</b>巨蟹 · 74</div>
+<div><b>♌</b>狮子 · 71</div><div><b>♍</b>处女 · 85</div><div><b>♎</b>天秤 · 78</div><div><b>♏</b>天蝎 · 66</div>
+<div><b>♐</b>射手 · 73</div><div><b>♑</b>摩羯 · 88</div><div><b>♒</b>水瓶 · 70</div><div><b>♓</b>双鱼 · 79</div>
+</div><p style="font-size:13px;color:#8a7d68;margin-top:14px">姓名学 / 易名：输入名字看五格三才（演示入口）</p></div>
+<footer>Metaphysics Space · Open-source demo, fictional readings for entertainment only · MIT © Liu Ben</footer>
+</div>
+<script>
+var names=["乾为天","坤为地","水雷屯","山水蒙","水天需","天水讼","地水师","水地比","风天小畜","天泽履","地天泰","天地否"];
+function cast(){var lines=[],yang=0;for(var i=0;i<6;i++){var s=0;for(var j=0;j<3;j++)s+=Math.random()<.5?2:3;var y=(s===7||s===9);if(y)yang++;lines.push(y?"━━━━━":"━━ ━━");}
+document.getElementById("lines").innerHTML=lines.reverse().join("<br>");
+document.getElementById("gua").textContent="得卦「"+names[Math.floor(Math.random()*names.length)]+"」· 阳爻 "+yang+" / 6 —— 演示断语：稳中求进，先守后攻。";}
+</script></body></html>
